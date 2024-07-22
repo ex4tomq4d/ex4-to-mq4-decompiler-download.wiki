@@ -3,7 +3,7 @@
 
 ## ![](https://i.ibb.co/Cny6p4d/for-jun2.jpg)
 
-### [Get Tool Here](https://ex4tomq4decompiler2024.quora.com/)
+EMAIL: extraco2024@mailfence.com
                                                                        
 **Exploring EX4 and MQ4 Decompiler Tool 2024:**
 Understanding EX4 Files:
